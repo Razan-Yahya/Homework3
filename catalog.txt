@@ -1,0 +1,3 @@
+Harry Potter,J.K. Rowling,5
+The Hobbit,J.R.R. Tolkien,3
+The Catcher in the Rye,J.D. Salinger,2
